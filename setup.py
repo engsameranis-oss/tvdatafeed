@@ -1,18 +1,18 @@
 from setuptools import setup
 
-with open("README.md", "r") as fh:
+with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
     name="tvdatafeed",
-    version="1.2.1",
+    version="1.3.0",
     packages=["tvDatafeed"],
-    url="https://github.com/baselsm/tvdatafeed/",
+    url="https://github.com/engsameranis-oss/tvdatafeed/",
     project_urls={
         "YouTube": "https://youtube.com/StreamAlpha?sub_confirmation=1",
         "Funding": "https://www.buymeacoffee.com/StreamAlpha",
         "Telegram Channel": "https://t.me/streamAlpha",
-        "Source": "https://github.com/StreamAlpha/tvdatafeed/",
+        "Source": "https://github.com/engsameranis-oss/tvdatafeed/",
         "Tracker": "https://github.com/StreamAlpha/tvdatafeed/issues",
     },
     license="MIT License",
@@ -23,9 +23,8 @@ setup(
     long_description=long_description,
     install_requires=[
         "setuptools",
-        "pandas",
-        "selenium",
-        "websocket-client",
-        "chromedriver-autoinstaller",
+        "pandas>=1.3",
+        "websocket-client>=0.57",
+        "requests>=2.20",
     ],
 )
